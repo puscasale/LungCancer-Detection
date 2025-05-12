@@ -48,3 +48,40 @@ For each input study (one or more contiguous CT slices):
   - `large.cell.carcinoma/`
   - `normal/`
   - `squamous.cell.carcinoma/`
+
+### 2.2 Data Volume
+
+- *Total images:* ~1 000 CT slices
+- *Split sizes (approximate):*
+  - *Train:* 70 %
+  - *Valid:* 10 %
+  - *Test:* 20 %
+
+### 2.3 Class & Split Distribution
+
+- *Overall class balance:* Each of the four histological categories represents roughly 25 % of the total dataset.
+- *Per-split distribution:* Within each split (Train/Valid/Test), images are approximately evenly distributed across the four classes
+
+## Impact and Problem Areas Addressed
+
+- *Health & Well-Being*  
+  Helps catch lung cancer at an early stage—when treatments are most effective—thereby improving patient survival rates and quality of life.
+
+- *Clinical Efficiency*  
+  Automates slice-by-slice review of CT scans, cutting down radiologists’ workload and turnaround time from an hour per study to just minutes.  
+
+- *Diagnostic Accuracy*  
+  Highlights subtle or low-contrast nodules that a fatigued reader might miss, reducing false negatives and ensuring more consistent readings.  
+
+- *Research & Innovation*  
+  Provides a benchmark dataset and evaluation pipeline for future AI methods, fostering ongoing improvements in medical imaging and cancer diagnostics.  
+
+
+## Project Authors
+
+This work was developed by:
+
+- Alexandra Cristina Pușcaș
+- Bianca Gabriela Pulpă
+- Bogdan Călin Florin Rebeleș  
+  Computer Science students at Babeș Bolyai University

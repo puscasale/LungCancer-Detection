@@ -328,6 +328,9 @@ After comparing all experiments, we selected the **two-block base CNN with filte
 
 In summary, exhaustive hyperparameter tuning on the base CNN revealed that a modest two-block network with 32→64 filters and a 128-unit dense layer (no dropout) produced the best trade-off between accuracy, balanced class performance, and computational efficiency. Although deeper VGG-ish and separable-conv variants showed strengths on certain subtypes, they underperformed overall or required significantly more compute. Therefore, the optimized base CNN was adopted as the final, production-ready model.
 
+## Teaser
+[Lung Cancer Detection - Teaser](https://youtu.be/7wmprAgTg4w)
+
 ## Project Authors
 
 This work was developed by:
